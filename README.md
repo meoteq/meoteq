@@ -6,4 +6,4 @@ I design and build whatever I can imagine: mostly desktop apps, small tools, bot
 
 If an idea pops into my head, chances are I'll build it and ship it. I like making the tools I actually need, and learning something new along the way.
 
-Right now I'm focused on [WebYou](https://github.com/meoteq/webyou): a friendly desktop IDE for learning to build websites with HTML, CSS, JavaScript, and PHP, plus a live preview.
+Right now I'm focused on [WebYou](https://github.com/meoteq/webyou): a friendly desktop IDE with live preview for learning to build websites with HTML, CSS, JavaScript, and PHP.
